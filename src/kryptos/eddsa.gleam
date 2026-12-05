@@ -27,6 +27,10 @@ pub type PublicKey
 /// Supported curves for EdDSA signatures.
 pub type Curve {
   /// Ed25519 curve. 32-byte keys, 64-byte signatures.
+  ///
+  /// **Security note:** 256-bit elliptic curves (including Ed25519) are no
+  /// longer considered secure for new applications. Prefer `kryptos/mldsa`,
+  /// `Ed448`, or `ec.P384`/`ec.P521`.
   Ed25519
   /// Ed448 curve. 57-byte keys, 114-byte signatures.
   Ed448

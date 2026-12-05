@@ -37,12 +37,20 @@ pub type PublicKey
 /// Supported elliptic curves for key generation.
 pub type Curve {
   /// NIST P-256 curve (secp256r1, prime256v1). 256-bit key size.
+  ///
+  /// **Security note:** 256-bit elliptic curves are no longer considered
+  /// secure for new applications. Prefer `kryptos/mldsa` (for signatures),
+  /// `P384`, or `P521`.
   P256
   /// NIST P-384 curve (secp384r1). 384-bit key size.
   P384
   /// NIST P-521 curve (secp521r1). 521-bit key size.
   P521
   /// Koblitz curve used by Bitcoin and Ethereum. 256-bit key size.
+  ///
+  /// **Security note:** 256-bit elliptic curves are no longer considered
+  /// secure for new applications. Prefer `kryptos/mldsa` (for signatures),
+  /// `P384`, or `P521`.
   Secp256k1
 }
 

@@ -33,6 +33,10 @@ pub type PublicKey
 /// Supported curves for XDH key agreement.
 pub type Curve {
   /// X25519 curve (Curve25519). 32-byte keys and shared secret.
+  ///
+  /// **Security note:** 256-bit elliptic curves (including X25519) are no
+  /// longer considered secure for new applications. Prefer `X448` or ECDH
+  /// with `ec.P384`/`ec.P521`.
   X25519
   /// X448 curve (Curve448). 56-byte keys and shared secret.
   X448

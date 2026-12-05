@@ -35,15 +35,15 @@ This library does not implement any cryptographic primitives itself. Security de
 
 ### Recommended Algorithms
 
-| Use Case             | Recommended                              |
-| -------------------- | ---------------------------------------- |
-| Hashing              | SHA-256, SHA-384, SHA-512, SHA3-256      |
-| HMAC                 | HMAC-SHA-256 or stronger                 |
-| Key Derivation       | HKDF                                     |
-| Symmetric Encryption | AES-GCM, ChaCha20-Poly1305               |
-| Signing              | EdDSA (Ed25519), ECDSA (P-256+), RSA-PSS |
-| Encryption           | RSA-OAEP                                 |
-| Key Agreement        | X25519, ECDH (P-256+)                    |
+| Use Case             | Recommended                                          |
+| -------------------- | ---------------------------------------------------- |
+| Hashing              | SHA-256, SHA-384, SHA-512, SHA3-256                  |
+| HMAC                 | HMAC-SHA-256 or stronger                             |
+| Key Derivation       | HKDF                                                 |
+| Symmetric Encryption | AES-GCM, ChaCha20-Poly1305                           |
+| Signing              | ML-DSA, EdDSA (Ed448), ECDSA (P-384, P-521), RSA-PSS |
+| Encryption           | RSA-OAEP                                             |
+| Key Agreement        | X448, ECDH (P-384, P-521)                            |
 
 ### Legacy Algorithms (Use with Caution)
 
@@ -54,6 +54,7 @@ The following are included for compatibility with existing systems but are not r
 - AES-CBC and AES-CTR have no authentication; prefer AEAD modes.
 - RSA PKCS#1 v1.5 encryption is vulnerable to padding oracle attacks.
 - RSA PKCS#1 v1.5 signing has no provable-security reduction; PSS is the modern choice.
+- 256-bit elliptic curves (P-256, secp256k1, Ed25519, X25519) are no longer considered secure; prefer ML-DSA (for signatures), P-384, P-521, Ed448, or X448.
 
 ## Runtime Requirements
 

@@ -1,0 +1,1223 @@
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/gleam.toml"
+[35mTRACE[0m checkout waiting for idle connection: ("https", github.com)
+[34mDEBUG[0m starting new connection 'Some("github.com")'
+[35mTRACE[0m Http::connect; scheme=Some("https"), host=Some("github.com"), port=None
+[34mDEBUG[0m connecting to 140.82.114.3:443
+[34mDEBUG[0m connected to 140.82.114.3:443
+[35mTRACE[0m http1 handshake complete, spawning background dispatcher task
+[35mTRACE[0m waiting for connection to be ready
+[35mTRACE[0m connection is ready
+[35mTRACE[0m checkout dropped for ("https", github.com)
+[35mTRACE[0m shouldn't retry!
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/README.md"
+[34mDEBUG[0m deleting_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang"
+[34mDEBUG[0m directory_did_not_exist_for_deletion [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang"
+[34mDEBUG[0m [1mdownload_deps[0m[2m:[0m locking_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam.lock"
+[34mDEBUG[0m [1mdownload_deps[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/gleam.toml"
+[34mDEBUG[0m [1mdownload_deps[0m[2m:[0m reading_manifest_toml
+[34mDEBUG[0m [1mdownload_deps[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/manifest.toml"
+[34mDEBUG[0m [1mdownload_deps[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/packages.toml"
+[34mDEBUG[0m [1mdownload_deps[0m[2m:[0m locking_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/gleam-dev-erlang.lock"
+[34mDEBUG[0m [1mdownload_deps[0m[2m:[0m locking_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/gleam-dev-javascript.lock"
+[34mDEBUG[0m [1mdownload_deps[0m[2m:[0m locking_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/gleam-prod-erlang.lock"
+[34mDEBUG[0m [1mdownload_deps[0m[2m:[0m locking_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/gleam-prod-javascript.lock"
+[34mDEBUG[0m [1mdownload_deps[0m[2m:[0m locking_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/gleam-lsp-erlang.lock"
+[34mDEBUG[0m [1mdownload_deps[0m[2m:[0m locking_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/gleam-lsp-javascript.lock"
+[34mDEBUG[0m [1mdownload_deps[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/packages.toml"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/gleam.toml"
+[34mDEBUG[0m writing_file [3mpath[0m[2m=[0m"/var/folders/fk/81495npj7z34wyxybhx25z200000gn/T/.tmp3sLfbq"
+[35mTRACE[0m spawn_beam_compiler [3mescript_path[0m[2m=[0m"/var/folders/fk/81495npj7z34wyxybhx25z200000gn/T/.tmp3sLfbq"
+[32m INFO[0m Compiling packages
+[34mDEBUG[0m locking_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/gleam-prod-erlang.lock"
+[32m INFO[0m removing_build_state_for_differing_configuration
+[34mDEBUG[0m deleting_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang"
+[34mDEBUG[0m directory_did_not_exist_for_deletion [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang"
+[34mDEBUG[0m creating_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang"
+[34mDEBUG[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/fingerprint"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/gleam.toml"
+[35mTRACE[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m gleam_source_files "/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/list.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/io.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/int.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/dynamic"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/string.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/function.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/bool.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/uri.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/float.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/set.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/bit_array.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/option.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/bytes_tree.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/pair.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/result.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/dict.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/order.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/string_tree.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/dynamic.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/dynamic/decode.gleam"
+[35mTRACE[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m CacheFiles::modules_with_meta_files "/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/order
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/float
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/int
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/option
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/dict
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/list
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/string_tree
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/string
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/bit_array
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/bool
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/bytes_tree
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/dynamic
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/dynamic/decode
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/function
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/io
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/pair
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/result
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/set
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/uri
+  Compiling gleam_stdlib
+[32m INFO[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m analysing_modules [3mcount[0m[2m=[0m19
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/order"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/float"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/int"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/option"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/dict"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/list"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/string_tree"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/string"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/bit_array"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/bool"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/bytes_tree"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/dynamic"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/dynamic/decode"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/function"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/io"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/pair"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/result"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/set"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/uri"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m performing_code_generation
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m creating_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m copying_native_source_files
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m copying_native_file [3mfile[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/dict.mjs"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m copying_file [3mfrom[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/dict.mjs" [3mto[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/dict.mjs"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m copying_native_file [3mfile[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam_stdlib.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m copying_file [3mfrom[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam_stdlib.erl" [3mto[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam_stdlib.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m copying_native_file [3mfile[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam_stdlib.mjs"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m copying_file [3mfrom[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam_stdlib.mjs" [3mto[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam_stdlib.mjs"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_stdlib/src/gleam/dynamic"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m skipping_entrypoint_generation
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@order.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@order.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@float.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@float.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@int.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@int.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@option.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@option.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@dict.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@dict.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@list.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@list.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@string_tree.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@string_tree.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@string.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@string.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@bit_array.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@bit_array.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@bool.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@bool.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@bytes_tree.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@bytes_tree.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@dynamic.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@dynamic.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@dynamic@decode.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@dynamic@decode.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"gleam@dynamic@decode_DecodeError.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/include/gleam@dynamic@decode_DecodeError.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"gleam@dynamic@decode_Decoder.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/include/gleam@dynamic@decode_Decoder.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@function.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@function.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@io.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@io.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@pair.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@pair.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@result.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@result.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@set.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@set.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"gleam@set_Set.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/include/gleam@set_Set.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@uri.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@uri.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"gleam@uri_Uri.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/include/gleam@uri_Uri.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m compiling_erlang
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m call_beam_compiler [3margs[0m[2m=[0m"{\"/Users/jtdowney/code/kryptos/build/prod/erlang\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/ebin\", [\"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@order.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@float.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@dict.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@list.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@bool.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@string_tree.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@string.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@function.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@dynamic@decode.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@pair.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@option.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@uri.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@bit_array.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@dynamic.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@int.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@io.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@result.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam_stdlib.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@bytes_tree.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@set.erl\"]}"
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@order.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@float.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@dict.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@list.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@bool.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@string_tree.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@string.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@function.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@dynamic@decode.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@pair.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@function.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@option.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@order.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@uri.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@bool.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@string_tree.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@bit_array.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@dynamic.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@pair.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@int.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@dict.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@io.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@dynamic.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@result.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@io.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam_stdlib.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@option.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@bytes_tree.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@float.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@set.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@result.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@int.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@string.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@bytes_tree.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@bit_array.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@set.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@uri.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@dynamic@decode.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam_stdlib.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@list.erl"}
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/ebin"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/ebin/gleam_stdlib.app"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_module_caches
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@order.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@order.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@float.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@float.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@int.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@int.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@option.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@option.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@dict.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@dict.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@list.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@list.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@string_tree.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@string_tree.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@string.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@string.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@bit_array.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@bit_array.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@bool.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@bool.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@bytes_tree.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@bytes_tree.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@dynamic.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@dynamic.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@dynamic@decode.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@dynamic@decode.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@function.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@function.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@io.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@io.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@pair.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@pair.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@result.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@result.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@set.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@set.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@uri.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_stdlib[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_stdlib/_gleam_artefacts/gleam@uri.cache_meta"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/bigi/gleam.toml"
+[35mTRACE[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m[1mload[0m[2m:[0m gleam_source_files "/Users/jtdowney/code/kryptos/build/packages/bigi/src"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/bigi/src"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/bigi/src/bigi.gleam"
+[35mTRACE[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m CacheFiles::modules_with_meta_files "/Users/jtdowney/code/kryptos/build/prod/erlang/bigi/_gleam_artefacts"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mbigi
+  Compiling bigi
+[32m INFO[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m analysing_modules [3mcount[0m[2m=[0m1
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"bigi"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m performing_code_generation
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m creating_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/bigi/_gleam_artefacts"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m copying_native_source_files
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/bigi/src"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m copying_native_file [3mfile[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/bigi/src/bigi_ffi.mjs"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m copying_file [3mfrom[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/bigi/src/bigi_ffi.mjs" [3mto[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/bigi/_gleam_artefacts/bigi_ffi.mjs"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m copying_native_file [3mfile[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/bigi/src/bigi_ffi.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m copying_file [3mfrom[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/bigi/src/bigi_ffi.erl" [3mto[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/bigi/_gleam_artefacts/bigi_ffi.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m skipping_entrypoint_generation
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"bigi.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/bigi/_gleam_artefacts/bigi.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m compiling_erlang
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m call_beam_compiler [3margs[0m[2m=[0m"{\"/Users/jtdowney/code/kryptos/build/prod/erlang\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/bigi/ebin\", [\"/Users/jtdowney/code/kryptos/build/prod/erlang/bigi/_gleam_artefacts/bigi_ffi.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/bigi/_gleam_artefacts/bigi.erl\"]}"
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/bigi/_gleam_artefacts/bigi_ffi.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/bigi/_gleam_artefacts/bigi.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/bigi/_gleam_artefacts/bigi_ffi.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/bigi/_gleam_artefacts/bigi.erl"}
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/bigi/ebin"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/bigi/ebin/bigi.app"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m writing_module_caches
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/bigi/_gleam_artefacts/bigi.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mbigi[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/bigi/_gleam_artefacts/bigi.cache_meta"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_time/gleam.toml"
+[35mTRACE[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m[1mload[0m[2m:[0m gleam_source_files "/Users/jtdowney/code/kryptos/build/packages/gleam_time/src"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_time/src"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_time/src/gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_time/src/gleam/time"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_time/src/gleam/time/timestamp.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_time/src/gleam/time/calendar.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_time/src/gleam/time/duration.gleam"
+[35mTRACE[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m CacheFiles::modules_with_meta_files "/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/time/duration
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/time/calendar
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mgleam/time/timestamp
+  Compiling gleam_time
+[32m INFO[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m analysing_modules [3mcount[0m[2m=[0m3
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/time/duration"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/time/calendar"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"gleam/time/timestamp"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m performing_code_generation
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m creating_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m copying_native_source_files
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_time/src"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m copying_native_file [3mfile[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_time/src/gleam_time_ffi.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m copying_file [3mfrom[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_time/src/gleam_time_ffi.erl" [3mto[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam_time_ffi.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_time/src/gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m copying_native_file [3mfile[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_time/src/gleam_time_ffi.mjs"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m copying_file [3mfrom[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_time/src/gleam_time_ffi.mjs" [3mto[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam_time_ffi.mjs"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/packages/gleam_time/src/gleam/time"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m skipping_entrypoint_generation
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@time@duration.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam@time@duration.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"gleam@time@duration_Duration.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/include/gleam@time@duration_Duration.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@time@calendar.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam@time@calendar.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"gleam@time@calendar_Date.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/include/gleam@time@calendar_Date.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"gleam@time@calendar_TimeOfDay.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/include/gleam@time@calendar_TimeOfDay.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"gleam@time@timestamp.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam@time@timestamp.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"gleam@time@timestamp_Timestamp.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/include/gleam@time@timestamp_Timestamp.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m compiling_erlang
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m call_beam_compiler [3margs[0m[2m=[0m"{\"/Users/jtdowney/code/kryptos/build/prod/erlang\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/ebin\", [\"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam@time@timestamp.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam@time@calendar.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam_time_ffi.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam@time@duration.erl\"]}"
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam@time@timestamp.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam@time@calendar.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam_time_ffi.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam@time@duration.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam_time_ffi.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam@time@calendar.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam@time@duration.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam@time@timestamp.erl"}
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/ebin"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/ebin/gleam_time.app"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m writing_module_caches
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam@time@duration.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam@time@duration.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam@time@calendar.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam@time@calendar.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam@time@timestamp.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mgleam_time[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/gleam_time/_gleam_artefacts/gleam@time@timestamp.cache_meta"
+[35mTRACE[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m gleam_source_files "/Users/jtdowney/code/kryptos/src"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/ecdh.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/aead.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/internal"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/x509"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/hash.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/mldsa.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/rsa.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/ecdsa.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/stream.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/x509.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/hmac.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/eddsa.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/block.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/xdh.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/crypto.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/ec.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/internal/concat_kdf.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/internal/der.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/internal/pbkdf2.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/internal/hchacha20.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/internal/utils.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/internal/hkdf.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/internal/rsa_crt.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/internal/mldsa.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/internal/subtle.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/internal/x509.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/x509/csr.gleam"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m[1mload[0m[2m:[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/x509/certificate.gleam"
+[35mTRACE[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m CacheFiles::modules_with_meta_files "/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/block
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/internal/hchacha20
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/aead
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/hash
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/internal/subtle
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/hmac
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/internal/concat_kdf
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/internal/hkdf
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/internal/pbkdf2
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/crypto
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/internal/utils
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/internal/der
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/ec
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/ecdh
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/ecdsa
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/eddsa
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/mldsa
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/internal/mldsa
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/internal/rsa_crt
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/rsa
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/xdh
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/x509
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/internal/x509
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/stream
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/x509/certificate
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m new_module_to_be_compiled [3mmodule[0m[2m=[0mkryptos/x509/csr
+  Compiling kryptos
+[32m INFO[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m analysing_modules [3mcount[0m[2m=[0m26
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/block"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/internal/hchacha20"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/aead"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/hash"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/internal/subtle"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/hmac"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/internal/concat_kdf"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/internal/hkdf"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/internal/pbkdf2"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/crypto"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/internal/utils"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/internal/der"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/ec"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/ecdh"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/ecdsa"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/eddsa"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/mldsa"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/internal/mldsa"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/internal/rsa_crt"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/rsa"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/xdh"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/x509"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/internal/x509"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/stream"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/x509/certificate"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Type checking [3mmodule[0m[2m=[0m"kryptos/x509/csr"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m performing_code_generation
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m creating_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m copying_native_source_files
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m copying_native_file [3mfile[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos_ffi.mjs"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m copying_file [3mfrom[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos_ffi.mjs" [3mto[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos_ffi.mjs"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m copying_native_file [3mfile[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos_ffi.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m copying_file [3mfrom[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos_ffi.erl" [3mto[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos_ffi.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/internal"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/x509"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m copying_native_file [3mfile[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/internal/hchacha20_ffi.mjs"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m creating_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos/internal"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m copying_file [3mfrom[0m[2m=[0m"/Users/jtdowney/code/kryptos/src/kryptos/internal/hchacha20_ffi.mjs" [3mto[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos/internal/hchacha20_ffi.mjs"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/test"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/test/wycheproof"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/test/kryptos"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/test/fixtures"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/test/cryptography_testvectors"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/test/birdie_snapshots"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/test/kryptos/internal"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/test/kryptos/x509"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/test/fixtures/x509"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/test/cryptography_testvectors/vectors"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/test/cryptography_testvectors/vectors/x509"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/test/cryptography_testvectors/vectors/x509/certificates"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/test/cryptography_testvectors/vectors/x509/requests"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/test/cryptography_testvectors/vectors/x509/certificates/ed448"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/test/cryptography_testvectors/vectors/x509/certificates/ed25519"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/test/cryptography_testvectors/vectors/x509/certificates/custom"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@@main.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m erlang_entrypoint_written
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@block.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@block.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@block_Aes.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@block_Aes.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@block_Ecb.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@block_Ecb.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@block_Cbc.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@block_Cbc.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@block_Ctr.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@block_Ctr.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@internal@hchacha20.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@hchacha20.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@aead.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@aead.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@aead_Gcm.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@aead_Gcm.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@aead_Ccm.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@aead_Ccm.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@aead_ChaCha20Poly1305.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@aead_ChaCha20Poly1305.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@aead_XChaCha20Poly1305.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@aead_XChaCha20Poly1305.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@hash.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@hash.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@hash_Shake128.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@hash_Shake128.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@hash_Shake256.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@hash_Shake256.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@internal@subtle.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@subtle.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@hmac.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@hmac.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@internal@concat_kdf.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@concat_kdf.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@internal@hkdf.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@hkdf.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@internal@pbkdf2.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@pbkdf2.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@crypto.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@crypto.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@internal@utils.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@utils.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@internal@der.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@der.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@ec.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ec.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@ecdh.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ecdh.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@ecdsa.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ecdsa.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@eddsa.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@eddsa.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@mldsa.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@mldsa.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@internal@mldsa.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@mldsa.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@internal@rsa_crt.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@rsa_crt.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@rsa.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@rsa.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@rsa_Oaep.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@rsa_Oaep.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@xdh.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@xdh.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@x509.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@x509_Oid.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509_Oid.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@x509_Name.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509_Name.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@x509_Rdn.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509_Rdn.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@x509_OtherName.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509_OtherName.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@x509_Unknown.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509_Unknown.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@x509_Extensions.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509_Extensions.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@x509_BasicConstraints.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509_BasicConstraints.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@x509_Validity.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509_Validity.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@x509_AuthorityKeyIdentifier.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509_AuthorityKeyIdentifier.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@internal@x509.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@x509.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@internal@x509_SigAlgInfo.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@internal@x509_SigAlgInfo.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@stream.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@stream.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@stream_ChaCha20.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@stream_ChaCha20.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@x509@certificate.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509@certificate.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@x509@certificate_BuiltCertificate.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509@certificate_BuiltCertificate.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@x509@certificate_ParsedCertificate.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509@certificate_ParsedCertificate.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@x509@certificate_Builder.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509@certificate_Builder.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang module [3mname[0m[2m=[0m"kryptos@x509@csr.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509@csr.erl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@x509@csr_BuiltCsr.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509@csr_BuiltCsr.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@x509@csr_ParsedCsr.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509@csr_ParsedCsr.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m Generated Erlang header [3mname[0m[2m=[0m"kryptos@x509@csr_Builder.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509@csr_Builder.hrl"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m compiling_erlang
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m call_beam_compiler [3margs[0m[2m=[0m"{\"/Users/jtdowney/code/kryptos/build/prod/erlang\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/ebin\", [\"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@concat_kdf.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@crypto.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@@main.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@der.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ecdh.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@mldsa.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@eddsa.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@aead.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@rsa_crt.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@mldsa.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@rsa.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@x509.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@stream.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509@certificate.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509@csr.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@block.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ecdsa.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@xdh.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos_ffi.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@hash.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@subtle.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@pbkdf2.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@hmac.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ec.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@hkdf.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@utils.erl\", \"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@hchacha20.erl\"]}"
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@concat_kdf.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@crypto.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@@main.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@der.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ecdh.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@mldsa.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@eddsa.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@aead.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@rsa_crt.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@mldsa.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ecdh.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@rsa.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@concat_kdf.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@x509.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@eddsa.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@stream.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@crypto.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509@certificate.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@mldsa.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@@main.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509@csr.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@stream.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@block.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@rsa.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ecdsa.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@aead.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@xdh.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos_ffi.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@block.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@hash.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@xdh.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@subtle.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ecdsa.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@pbkdf2.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@subtle.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@hmac.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@pbkdf2.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ec.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@rsa_crt.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@hkdf.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@hash.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@utils.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@hmac.erl"}
+{compiling,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@hchacha20.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@hkdf.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ec.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@hchacha20.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@utils.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509@csr.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@mldsa.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@x509.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@der.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509@certificate.erl"}
+{compiled,"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos_ffi.erl"}
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m reading_directory [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/ebin"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/ebin/kryptos.app"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_module_caches
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@block.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@block.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@hchacha20.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@hchacha20.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@aead.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@aead.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@hash.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@hash.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@subtle.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@subtle.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@hmac.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@hmac.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@concat_kdf.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@concat_kdf.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@hkdf.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@hkdf.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@pbkdf2.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@pbkdf2.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@crypto.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@crypto.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@utils.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@utils.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@der.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@der.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ec.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ec.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ecdh.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ecdh.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ecdsa.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ecdsa.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@eddsa.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@eddsa.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@mldsa.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@mldsa.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@mldsa.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@mldsa.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@rsa_crt.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@rsa_crt.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@rsa.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@rsa.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@xdh.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@xdh.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@x509.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@x509.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@stream.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@stream.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509@certificate.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509@certificate.cache_meta"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509@csr.cache"
+[34mDEBUG[0m [1mcompile[0m[1m{[0m[3mpackage[0m[2m=[0mkryptos[1m}[0m[2m:[0m writing_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509@csr.cache_meta"
+   Compiled in 0.50s
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@block.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@hchacha20.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@aead.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@hash.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@subtle.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@hmac.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@concat_kdf.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@hkdf.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@pbkdf2.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@crypto.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@utils.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@der.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ec.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ecdh.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@ecdsa.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@eddsa.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@mldsa.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@mldsa.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@rsa_crt.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@rsa.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@xdh.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@internal@x509.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@stream.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509@certificate.erl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/_gleam_artefacts/kryptos@x509@csr.erl"
+[35mTRACE[0m automatically discovered CWD: /Users/jtdowney/code/kryptos
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509@csr_BuiltCsr.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509@csr_ParsedCsr.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@block_Ctr.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509_Extensions.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509_OtherName.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509_Name.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509@certificate_ParsedCertificate.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@aead_ChaCha20Poly1305.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509@csr_Builder.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509_Oid.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509_Validity.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@rsa_Oaep.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@hash_Shake256.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@aead_Gcm.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@stream_ChaCha20.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509@certificate_BuiltCertificate.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@aead_Ccm.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@internal@x509_SigAlgInfo.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509_Unknown.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509_BasicConstraints.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@block_Aes.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@hash_Shake128.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@block_Cbc.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@block_Ecb.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509_Rdn.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509_AuthorityKeyIdentifier.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@x509@certificate_Builder.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/include/kryptos@aead_XChaCha20Poly1305.hrl"
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/build/prod/erlang/kryptos/ebin/kryptos.app"
+[35mTRACE[0m automatically discovered CWD: /Users/jtdowney/code/kryptos
+[35mTRACE[0m automatically discovered CWD: /Users/jtdowney/code/kryptos
+[35mTRACE[0m automatically discovered CWD: /Users/jtdowney/code/kryptos
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/ecdh.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/aead.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/internal/concat_kdf.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/internal/der.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/internal/pbkdf2.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/internal/hchacha20.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/internal/utils.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/internal/hkdf.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/internal/rsa_crt.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/internal/mldsa.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/internal/subtle.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/internal/x509.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/x509/csr.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/x509/certificate.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/hash.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/mldsa.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/rsa.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/ecdsa.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/stream.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/x509.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/hmac.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/eddsa.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/block.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/xdh.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/crypto.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/ec.gleam"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos/internal/hchacha20_ffi.mjs"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos_ffi.mjs"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"src/kryptos_ffi.erl"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"README.md"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"gleam.toml"
+[32m INFO[0m Adding file system file to tarball [3mfile[0m[2m=[0m"LICENSE"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@block.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@internal@hchacha20.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@aead.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@hash.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@internal@subtle.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@hmac.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@internal@concat_kdf.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@internal@hkdf.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@internal@pbkdf2.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@crypto.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@internal@utils.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@internal@der.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@ec.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@ecdh.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@ecdsa.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@eddsa.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@mldsa.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@internal@mldsa.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@internal@rsa_crt.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@rsa.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@xdh.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@x509.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@internal@x509.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@stream.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@x509@certificate.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos@x509@csr.erl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@x509@csr_BuiltCsr.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@x509@csr_ParsedCsr.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@block_Ctr.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@x509_Extensions.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@x509_OtherName.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@x509_Name.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@x509@certificate_ParsedCertificate.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@aead_ChaCha20Poly1305.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@x509@csr_Builder.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@x509_Oid.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@x509_Validity.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@rsa_Oaep.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@hash_Shake256.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@aead_Gcm.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@stream_ChaCha20.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@x509@certificate_BuiltCertificate.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@aead_Ccm.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@internal@x509_SigAlgInfo.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@x509_Unknown.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@x509_BasicConstraints.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@block_Aes.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@hash_Shake128.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@block_Cbc.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@block_Ecb.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@x509_Rdn.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@x509_AuthorityKeyIdentifier.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@x509@certificate_Builder.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"include/kryptos@aead_XChaCha20Poly1305.hrl"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"src/kryptos.app.src"
+[32m INFO[0m Generated contents.tar.gz
+[32m INFO[0m Generated Hex metadata.config [3mcontents[0m[2m=[0m"{<<\"name\">>, <<\"kryptos\"/utf8>>}.\n{<<\"app\">>, <<\"kryptos\"/utf8>>}.\n{<<\"version\">>, <<\"1.6.0\"/utf8>>}.\n{<<\"description\">>, <<\"Cryptography library for Gleam targeting Erlang and JavaScript\"/utf8>>}.\n{<<\"licenses\">>, [<<\"Apache-2.0\"/utf8>>]}.\n{<<\"build_tools\">>, [<<\"gleam\"/utf8>>]}.\n{<<\"links\">>, [\n  {<<\"Repository\"/utf8>>, <<\"https://github.com/jtdowney/kryptos\"/utf8>>}\n]}.\n{<<\"requirements\">>, [\n  {<<\"gleam_time\"/utf8>>, [\n  {<<\"app\">>, <<\"gleam_time\"/utf8>>},\n    {<<\"optional\">>, false},\n    {<<\"requirement\">>, <<\">= 1.7.0 and < 2.0.0\"/utf8>>}\n  ]},\n  {<<\"gleam_stdlib\"/utf8>>, [\n  {<<\"app\">>, <<\"gleam_stdlib\"/utf8>>},\n    {<<\"optional\">>, false},\n    {<<\"requirement\">>, <<\">= 0.44.0 and < 2.0.0\"/utf8>>}\n  ]},\n  {<<\"bigi\"/utf8>>, [\n  {<<\"app\">>, <<\"bigi\"/utf8>>},\n    {<<\"optional\">>, false},\n    {<<\"requirement\">>, <<\">= 4.1.0 and < 5.0.0\"/utf8>>}\n  ]}\n]}.\n{<<\"files\">>, [\n  <<\"LICENSE\"/utf8>>,\n  <<\"README.md\"/utf8>>,\n  <<\"gleam.toml\"/utf8>>,\n  <<\"include/kryptos@aead_Ccm.hrl\"/utf8>>,\n  <<\"include/kryptos@aead_ChaCha20Poly1305.hrl\"/utf8>>,\n  <<\"include/kryptos@aead_Gcm.hrl\"/utf8>>,\n  <<\"include/kryptos@aead_XChaCha20Poly1305.hrl\"/utf8>>,\n  <<\"include/kryptos@block_Aes.hrl\"/utf8>>,\n  <<\"include/kryptos@block_Cbc.hrl\"/utf8>>,\n  <<\"include/kryptos@block_Ctr.hrl\"/utf8>>,\n  <<\"include/kryptos@block_Ecb.hrl\"/utf8>>,\n  <<\"include/kryptos@hash_Shake128.hrl\"/utf8>>,\n  <<\"include/kryptos@hash_Shake256.hrl\"/utf8>>,\n  <<\"include/kryptos@internal@x509_SigAlgInfo.hrl\"/utf8>>,\n  <<\"include/kryptos@rsa_Oaep.hrl\"/utf8>>,\n  <<\"include/kryptos@stream_ChaCha20.hrl\"/utf8>>,\n  <<\"include/kryptos@x509@certificate_Builder.hrl\"/utf8>>,\n  <<\"include/kryptos@x509@certificate_BuiltCertificate.hrl\"/utf8>>,\n  <<\"include/kryptos@x509@certificate_ParsedCertificate.hrl\"/utf8>>,\n  <<\"include/kryptos@x509@csr_Builder.hrl\"/utf8>>,\n  <<\"include/kryptos@x509@csr_BuiltCsr.hrl\"/utf8>>,\n  <<\"include/kryptos@x509@csr_ParsedCsr.hrl\"/utf8>>,\n  <<\"include/kryptos@x509_AuthorityKeyIdentifier.hrl\"/utf8>>,\n  <<\"include/kryptos@x509_BasicConstraints.hrl\"/utf8>>,\n  <<\"include/kryptos@x509_Extensions.hrl\"/utf8>>,\n  <<\"include/kryptos@x509_Name.hrl\"/utf8>>,\n  <<\"include/kryptos@x509_Oid.hrl\"/utf8>>,\n  <<\"include/kryptos@x509_OtherName.hrl\"/utf8>>,\n  <<\"include/kryptos@x509_Rdn.hrl\"/utf8>>,\n  <<\"include/kryptos@x509_Unknown.hrl\"/utf8>>,\n  <<\"include/kryptos@x509_Validity.hrl\"/utf8>>,\n  <<\"src/kryptos.app.src\"/utf8>>,\n  <<\"src/kryptos/aead.gleam\"/utf8>>,\n  <<\"src/kryptos/block.gleam\"/utf8>>,\n  <<\"src/kryptos/crypto.gleam\"/utf8>>,\n  <<\"src/kryptos/ec.gleam\"/utf8>>,\n  <<\"src/kryptos/ecdh.gleam\"/utf8>>,\n  <<\"src/kryptos/ecdsa.gleam\"/utf8>>,\n  <<\"src/kryptos/eddsa.gleam\"/utf8>>,\n  <<\"src/kryptos/hash.gleam\"/utf8>>,\n  <<\"src/kryptos/hmac.gleam\"/utf8>>,\n  <<\"src/kryptos/internal/concat_kdf.gleam\"/utf8>>,\n  <<\"src/kryptos/internal/der.gleam\"/utf8>>,\n  <<\"src/kryptos/internal/hchacha20.gleam\"/utf8>>,\n  <<\"src/kryptos/internal/hchacha20_ffi.mjs\"/utf8>>,\n  <<\"src/kryptos/internal/hkdf.gleam\"/utf8>>,\n  <<\"src/kryptos/internal/mldsa.gleam\"/utf8>>,\n  <<\"src/kryptos/internal/pbkdf2.gleam\"/utf8>>,\n  <<\"src/kryptos/internal/rsa_crt.gleam\"/utf8>>,\n  <<\"src/kryptos/internal/subtle.gleam\"/utf8>>,\n  <<\"src/kryptos/internal/utils.gleam\"/utf8>>,\n  <<\"src/kryptos/internal/x509.gleam\"/utf8>>,\n  <<\"src/kryptos/mldsa.gleam\"/utf8>>,\n  <<\"src/kryptos/rsa.gleam\"/utf8>>,\n  <<\"src/kryptos/stream.gleam\"/utf8>>,\n  <<\"src/kryptos/x509.gleam\"/utf8>>,\n  <<\"src/kryptos/x509/certificate.gleam\"/utf8>>,\n  <<\"src/kryptos/x509/csr.gleam\"/utf8>>,\n  <<\"src/kryptos/xdh.gleam\"/utf8>>,\n  <<\"src/kryptos@aead.erl\"/utf8>>,\n  <<\"src/kryptos@block.erl\"/utf8>>,\n  <<\"src/kryptos@crypto.erl\"/utf8>>,\n  <<\"src/kryptos@ec.erl\"/utf8>>,\n  <<\"src/kryptos@ecdh.erl\"/utf8>>,\n  <<\"src/kryptos@ecdsa.erl\"/utf8>>,\n  <<\"src/kryptos@eddsa.erl\"/utf8>>,\n  <<\"src/kryptos@hash.erl\"/utf8>>,\n  <<\"src/kryptos@hmac.erl\"/utf8>>,\n  <<\"src/kryptos@internal@concat_kdf.erl\"/utf8>>,\n  <<\"src/kryptos@internal@der.erl\"/utf8>>,\n  <<\"src/kryptos@internal@hchacha20.erl\"/utf8>>,\n  <<\"src/kryptos@internal@hkdf.erl\"/utf8>>,\n  <<\"src/kryptos@internal@mldsa.erl\"/utf8>>,\n  <<\"src/kryptos@internal@pbkdf2.erl\"/utf8>>,\n  <<\"src/kryptos@internal@rsa_crt.erl\"/utf8>>,\n  <<\"src/kryptos@internal@subtle.erl\"/utf8>>,\n  <<\"src/kryptos@internal@utils.erl\"/utf8>>,\n  <<\"src/kryptos@internal@x509.erl\"/utf8>>,\n  <<\"src/kryptos@mldsa.erl\"/utf8>>,\n  <<\"src/kryptos@rsa.erl\"/utf8>>,\n  <<\"src/kryptos@stream.erl\"/utf8>>,\n  <<\"src/kryptos@x509.erl\"/utf8>>,\n  <<\"src/kryptos@x509@certificate.erl\"/utf8>>,\n  <<\"src/kryptos@x509@csr.erl\"/utf8>>,\n  <<\"src/kryptos@xdh.erl\"/utf8>>,\n  <<\"src/kryptos_ffi.erl\"/utf8>>,\n  <<\"src/kryptos_ffi.mjs\"/utf8>>\n]}.\n"
+[32m INFO[0m Generated Hex package inner checksum [3mchecksum[0m[2m=[0m432AC254F2BE5FE14DCFBCDD2A27F08AC2526DCB07478684CA54F5C4480404C6
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"VERSION"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"metadata.config"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"contents.tar.gz"
+[32m INFO[0m Adding in memory file to tarball [3mfile[0m[2m=[0m"CHECKSUM"
+[32m INFO[0m Generated package Hex release tarball
+ Generating documentation
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/code/kryptos/README.md"
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m built glob set; 1 literals, 0 basenames, 0 extensions, 1 prefixes, 0 suffixes, 0 required extensions, 0 regexes
+[34mDEBUG[0m creating_tar_archive
+
+Generated files:
+  - include/kryptos@aead_Ccm.hrl
+  - include/kryptos@aead_ChaCha20Poly1305.hrl
+  - include/kryptos@aead_Gcm.hrl
+  - include/kryptos@aead_XChaCha20Poly1305.hrl
+  - include/kryptos@block_Aes.hrl
+  - include/kryptos@block_Cbc.hrl
+  - include/kryptos@block_Ctr.hrl
+  - include/kryptos@block_Ecb.hrl
+  - include/kryptos@hash_Shake128.hrl
+  - include/kryptos@hash_Shake256.hrl
+  - include/kryptos@internal@x509_SigAlgInfo.hrl
+  - include/kryptos@rsa_Oaep.hrl
+  - include/kryptos@stream_ChaCha20.hrl
+  - include/kryptos@x509@certificate_Builder.hrl
+  - include/kryptos@x509@certificate_BuiltCertificate.hrl
+  - include/kryptos@x509@certificate_ParsedCertificate.hrl
+  - include/kryptos@x509@csr_Builder.hrl
+  - include/kryptos@x509@csr_BuiltCsr.hrl
+  - include/kryptos@x509@csr_ParsedCsr.hrl
+  - include/kryptos@x509_AuthorityKeyIdentifier.hrl
+  - include/kryptos@x509_BasicConstraints.hrl
+  - include/kryptos@x509_Extensions.hrl
+  - include/kryptos@x509_Name.hrl
+  - include/kryptos@x509_Oid.hrl
+  - include/kryptos@x509_OtherName.hrl
+  - include/kryptos@x509_Rdn.hrl
+  - include/kryptos@x509_Unknown.hrl
+  - include/kryptos@x509_Validity.hrl
+  - src/kryptos.app.src
+  - src/kryptos@aead.erl
+  - src/kryptos@block.erl
+  - src/kryptos@crypto.erl
+  - src/kryptos@ec.erl
+  - src/kryptos@ecdh.erl
+  - src/kryptos@ecdsa.erl
+  - src/kryptos@eddsa.erl
+  - src/kryptos@hash.erl
+  - src/kryptos@hmac.erl
+  - src/kryptos@internal@concat_kdf.erl
+  - src/kryptos@internal@der.erl
+  - src/kryptos@internal@hchacha20.erl
+  - src/kryptos@internal@hkdf.erl
+  - src/kryptos@internal@mldsa.erl
+  - src/kryptos@internal@pbkdf2.erl
+  - src/kryptos@internal@rsa_crt.erl
+  - src/kryptos@internal@subtle.erl
+  - src/kryptos@internal@utils.erl
+  - src/kryptos@internal@x509.erl
+  - src/kryptos@mldsa.erl
+  - src/kryptos@rsa.erl
+  - src/kryptos@stream.erl
+  - src/kryptos@x509.erl
+  - src/kryptos@x509@certificate.erl
+  - src/kryptos@x509@csr.erl
+  - src/kryptos@xdh.erl
+
+Source files:
+  - LICENSE
+  - README.md
+  - gleam.toml
+  - src/kryptos/aead.gleam
+  - src/kryptos/block.gleam
+  - src/kryptos/crypto.gleam
+  - src/kryptos/ec.gleam
+  - src/kryptos/ecdh.gleam
+  - src/kryptos/ecdsa.gleam
+  - src/kryptos/eddsa.gleam
+  - src/kryptos/hash.gleam
+  - src/kryptos/hmac.gleam
+  - src/kryptos/internal/concat_kdf.gleam
+  - src/kryptos/internal/der.gleam
+  - src/kryptos/internal/hchacha20.gleam
+  - src/kryptos/internal/hchacha20_ffi.mjs
+  - src/kryptos/internal/hkdf.gleam
+  - src/kryptos/internal/mldsa.gleam
+  - src/kryptos/internal/pbkdf2.gleam
+  - src/kryptos/internal/rsa_crt.gleam
+  - src/kryptos/internal/subtle.gleam
+  - src/kryptos/internal/utils.gleam
+  - src/kryptos/internal/x509.gleam
+  - src/kryptos/mldsa.gleam
+  - src/kryptos/rsa.gleam
+  - src/kryptos/stream.gleam
+  - src/kryptos/x509/certificate.gleam
+  - src/kryptos/x509/csr.gleam
+  - src/kryptos/x509.gleam
+  - src/kryptos/xdh.gleam
+  - src/kryptos_ffi.erl
+  - src/kryptos_ffi.mjs
+
+Name: kryptos
+Version: 1.6.0
+
+Do you wish to publish this package? [y/n]: [34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/Library/Caches/gleam/hex/hexpm/credentials.toml"
+[34mDEBUG[0m http-send [3mmethod[0m[2m=[0m"POST" [3murl[0m[2m=[0m"https://hex.pm/api/oauth/token"
+[35mTRACE[0m checkout waiting for idle connection: ("https", hex.pm)
+[34mDEBUG[0m starting new connection 'Some("hex.pm")'
+[35mTRACE[0m Http::connect; scheme=Some("https"), host=Some("hex.pm"), port=None
+[34mDEBUG[0m connecting to 35.241.14.39:443
+[34mDEBUG[0m connected to 35.241.14.39:443
+[35mTRACE[0m http1 handshake complete, spawning background dispatcher task
+[35mTRACE[0m waiting for connection to be ready
+[35mTRACE[0m connection is ready
+[35mTRACE[0m checkout dropped for ("https", hex.pm)
+[35mTRACE[0m put; add idle connection for ("https", hex.pm)
+[34mDEBUG[0m pooling idle connection for ("https", hex.pm)
+[35mTRACE[0m shouldn't retry!
+[35mTRACE[0m Hex OAuth refresh token rejected [3moauth_error_code[0m[2m=[0minvalid_grant [3moauth_error_description[0m[2m=[0mInvalid refresh token
+[34mDEBUG[0m reading_file [3mpath[0m[2m=[0m"/Users/jtdowney/Library/Caches/gleam/hex/hexpm/credentials.toml"
+[34mDEBUG[0m http-send [3mmethod[0m[2m=[0m"POST" [3murl[0m[2m=[0m"https://hex.pm/api/oauth/device_authorization"
+[35mTRACE[0m take? ("https", hex.pm): expiration = Some(90s)
+[34mDEBUG[0m reuse idle connection for ("https", hex.pm)
+[35mTRACE[0m put; add idle connection for ("https", hex.pm)
+[34mDEBUG[0m pooling idle connection for ("https", hex.pm)
+[35mTRACE[0m shouldn't retry!
+Your Hex verification code:
+
+    46L96MR9
+
+Verify this code matches what is shown in your browser.
+
+Press Enter to open https://hex.pm/oauth/device?user_code=46L96MR9
+[34mDEBUG[0m http-send [3mmethod[0m[2m=[0m"POST" [3murl[0m[2m=[0m"https://hex.pm/api/oauth/token"
+[35mTRACE[0m take? ("https", hex.pm): expiration = Some(90s)
+[34mDEBUG[0m reuse idle connection for ("https", hex.pm)
+[35mTRACE[0m put; add idle connection for ("https", hex.pm)
+[34mDEBUG[0m pooling idle connection for ("https", hex.pm)
+[35mTRACE[0m shouldn't retry!
+[34mDEBUG[0m http-send [3mmethod[0m[2m=[0m"POST" [3murl[0m[2m=[0m"https://hex.pm/api/oauth/token"
+[35mTRACE[0m take? ("https", hex.pm): expiration = Some(90s)
+[34mDEBUG[0m reuse idle connection for ("https", hex.pm)
+[35mTRACE[0m put; add idle connection for ("https", hex.pm)
+[34mDEBUG[0m pooling idle connection for ("https", hex.pm)
+[35mTRACE[0m shouldn't retry!
+[34mDEBUG[0m http-send [3mmethod[0m[2m=[0m"POST" [3murl[0m[2m=[0m"https://hex.pm/api/oauth/token"
+[35mTRACE[0m take? ("https", hex.pm): expiration = Some(90s)
+[34mDEBUG[0m reuse idle connection for ("https", hex.pm)
+[35mTRACE[0m put; add idle connection for ("https", hex.pm)
+[34mDEBUG[0m pooling idle connection for ("https", hex.pm)
+[35mTRACE[0m shouldn't retry!
+[34mDEBUG[0m http-send [3mmethod[0m[2m=[0m"POST" [3murl[0m[2m=[0m"https://hex.pm/api/oauth/token"
+[35mTRACE[0m take? ("https", hex.pm): expiration = Some(90s)
+[34mDEBUG[0m reuse idle connection for ("https", hex.pm)
+[35mTRACE[0m put; add idle connection for ("https", hex.pm)
+[34mDEBUG[0m pooling idle connection for ("https", hex.pm)
+[35mTRACE[0m shouldn't retry!
+[34mDEBUG[0m http-send [3mmethod[0m[2m=[0m"POST" [3murl[0m[2m=[0m"https://hex.pm/api/oauth/token"
+[35mTRACE[0m take? ("https", hex.pm): expiration = Some(90s)
+[34mDEBUG[0m reuse idle connection for ("https", hex.pm)
+[35mTRACE[0m put; add idle connection for ("https", hex.pm)
+[34mDEBUG[0m pooling idle connection for ("https", hex.pm)
+[35mTRACE[0m shouldn't retry!
+[34mDEBUG[0m http-send [3mmethod[0m[2m=[0m"POST" [3murl[0m[2m=[0m"https://hex.pm/api/oauth/token"
+[35mTRACE[0m take? ("https", hex.pm): expiration = Some(90s)
+[34mDEBUG[0m reuse idle connection for ("https", hex.pm)
+[35mTRACE[0m put; add idle connection for ("https", hex.pm)
+[34mDEBUG[0m pooling idle connection for ("https", hex.pm)
+[35mTRACE[0m shouldn't retry!
+Please enter a new unique password, at least 8 characters long.
+It will be used to locally encrypt your Hex API tokens.
+
+[34mDEBUG[0m writing_private_file [3mpath[0m[2m=[0m"/Users/jtdowney/Library/Caches/gleam/hex/hexpm/credentials.toml"
+
+Revoking old authentication credentials
+Enter your two-factor authentication code: [34mDEBUG[0m http-send [3mmethod[0m[2m=[0m"POST" [3murl[0m[2m=[0m"https://hex.pm/api/oauth/revoke_by_hash"
+[35mTRACE[0m take? ("https", hex.pm): expiration = Some(90s)
+[34mDEBUG[0m reuse idle connection for ("https", hex.pm)
+[35mTRACE[0m put; add idle connection for ("https", hex.pm)
+[34mDEBUG[0m pooling idle connection for ("https", hex.pm)
+[35mTRACE[0m shouldn't retry!
+Enter your two-factor authentication code:  Publishing kryptos v1.6.0
+[32m INFO[0m Publishing package, replace: false
+[34mDEBUG[0m http-send [3mmethod[0m[2m=[0m"POST" [3murl[0m[2m=[0m"https://hex.pm/api/publish?replace=false"
+[35mTRACE[0m take? ("https", hex.pm): expiration = Some(90s)
+[34mDEBUG[0m reuse idle connection for ("https", hex.pm)
+[35mTRACE[0m put; add idle connection for ("https", hex.pm)
+[34mDEBUG[0m pooling idle connection for ("https", hex.pm)
+[35mTRACE[0m shouldn't retry!
+ Publishing documentation
+[32m INFO[0m publishing_documentation
+[34mDEBUG[0m http-send [3mmethod[0m[2m=[0m"POST" [3murl[0m[2m=[0m"https://hex.pm/api/packages/kryptos/releases/1.6.0/docs"
+[35mTRACE[0m take? ("https", hex.pm): expiration = Some(90s)
+[34mDEBUG[0m reuse idle connection for ("https", hex.pm)
+[35mTRACE[0m put; add idle connection for ("https", hex.pm)
+[34mDEBUG[0m pooling idle connection for ("https", hex.pm)
+[35mTRACE[0m shouldn't retry!
+  Published package and documentation
+
+View your package at https://hex.pm/packages/kryptos
+[32m INFO[0m Successfully completed
